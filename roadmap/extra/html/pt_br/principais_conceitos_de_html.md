@@ -2,8 +2,8 @@
 
 **Traduções**
 
-- [EN-US](./html_must_know.md)
-- [PT-BR](./pt_br/principais_conceitos_de_html.md)
+- [EN-US](./../html_must_know.md)
+- [PT-BR](./principais_conceitos_de_html.md)
 ## Navegação
 
 
