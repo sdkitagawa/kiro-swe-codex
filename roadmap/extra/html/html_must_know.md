@@ -4,8 +4,6 @@
 
 - [EN-US](./html_must_know.md)
 - [PT-BR](./pt_br/principais_conceitos_de_html.md)
-## Navigation
-
 
 ## Navigation
 
