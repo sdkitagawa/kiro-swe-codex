@@ -89,6 +89,9 @@ Sometimes have extra information and we call those `attributes`.
 ```html
 <a href="https://google.com">Visit Google</a>
 ```
+
+Let's break it down:
+
 ```md
 <a             → What it is: An Anchor link
 href="..."     → Where the link goes (href stand for Hyper Reference)
@@ -109,7 +112,9 @@ Some tags don't need a closing tag because they are `self-closing tags`.
 ```jsx
 <img src="my_image.jpg" />
 ```
-```
+
+Let's break it down again:
+
 ```md
 <img           → What it is: Image loader
 src="..."      → Where the image is being loaded from (src stand for Source)
