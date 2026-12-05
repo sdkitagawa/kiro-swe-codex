@@ -67,8 +67,8 @@ O mesmo vale para parágrafos:
 
 ```html
 <p>Este é meu parágrafo</p>
- ↑                    ↑
-início                fim
+ ↑                       ↑
+início                  fim
 ```
 
 ```md
@@ -89,6 +89,9 @@ início                fim
 ```html
 <a href="https://google.com">Acesse o Google</a>
 ```
+
+Vamos destrinchar:
+
 ```md
 <a             → O que é: um link âncora
 href="..."     → Para onde o link leva (href vem de Hyper Reference, referência de hipertexto)
@@ -109,7 +112,9 @@ Algumas tags não precisam de uma tag de fechamento porque são `tags de autofec
 ```jsx
 <img src="minha_imagem.jpg" />
 ```
-```
+
+Vamos destrinchar novamente:
+
 ```md
 <img           → O que é: carregador de imagem
 src="..."      → De onde a imagem é carregada (src vem de Source, origem)
@@ -254,13 +259,13 @@ E agora tudo faz muito mais sentido e é muito mais semântico, porque a estrutu
 
 <table>
         <td>
-            <img src="./assets/images/non_semantic_html.png">
+            <img src="./../assets/images/non_semantic_html.png">
         </td>
         <td>
-            <img src="./assets/images/semantic_html_01.png">
+            <img src="./../assets/images/semantic_html_01.png">
         </td>
         <td>
-            <img src="./assets/images/semantic_html_02.png">
+            <img src="./../assets/images/semantic_html_02.png">
         </td>
 </table>
 
